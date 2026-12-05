@@ -1,4 +1,93 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Zotero">
-  <rect x="12" y="12" width="104" height="104" rx="22" fill="#CC2936"/>
-  <path d="M38 36H90V49L55 83H90V94H38V81L73 47H38V36Z" fill="#FFFFFF"/>
+  <defs>
+    <filter id="cardShadow" x="-12%" y="-8%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.2" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+    <filter id="curlShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="-1.5" dy="1.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="tabMagenta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2689A"/>
+      <stop offset="100%" stop-color="#B94B7E"/>
+    </linearGradient>
+    <linearGradient id="tabOrange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FA8F52"/>
+      <stop offset="100%" stop-color="#EE763C"/>
+    </linearGradient>
+    <linearGradient id="tabIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6076EB"/>
+      <stop offset="100%" stop-color="#7B91F7"/>
+    </linearGradient>
+    <linearGradient id="tabSky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#53A8DC"/>
+      <stop offset="100%" stop-color="#6EC0EE"/>
+    </linearGradient>
+    <linearGradient id="backPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F2F6"/>
+      <stop offset="100%" stop-color="#E4E7EE"/>
+    </linearGradient>
+    <linearGradient id="frontPaper" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="78%" stop-color="#FBFBFD"/>
+      <stop offset="100%" stop-color="#F1F2F6"/>
+    </linearGradient>
+    <linearGradient id="curlBack" x1="0.15" y1="0.15" x2="0.85" y2="0.85">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E7E9EF"/>
+      <stop offset="100%" stop-color="#D3D7E0"/>
+    </linearGradient>
+    <linearGradient id="zoteroRed" x1="0.1" y1="0.05" x2="0.9" y2="0.95">
+      <stop offset="0%" stop-color="#F55B5D"/>
+      <stop offset="55%" stop-color="#E93E45"/>
+      <stop offset="100%" stop-color="#D92835"/>
+    </linearGradient>
+    <clipPath id="backClip">
+      <rect x="13" y="13" width="102" height="102" rx="22"/>
+    </clipPath>
+    <clipPath id="frontClip">
+      <path d="M 35 13 H 93 A 22 22 0 0 1 115 35 V 69 C 115 76.5 109.5 79.5 101 82.5 C 90.5 86.2 84.5 94 81.2 104 C 79.5 109.2 76.5 111 71 111 H 35 A 22 22 0 0 1 13 89 V 35 A 22 22 0 0 1 35 13 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sticky index tabs -->
+  <rect x="33" y="4" width="32" height="14" rx="1.5" fill="url(#tabMagenta)"/>
+  <rect x="5" y="59" width="14" height="32" rx="1.5" fill="url(#tabOrange)"/>
+  <rect x="109" y="57" width="10.5" height="24" rx="1.5" fill="url(#tabSky)"/>
+  <rect x="109" y="33" width="14" height="32" rx="1.5" fill="url(#tabIndigo)"/>
+
+  <!-- Back stacked page with yellow highlight lines visible under the curl -->
+  <g filter="url(#cardShadow)">
+    <rect x="13" y="13" width="102" height="102" rx="22" fill="url(#backPaper)" stroke="#D5D9E2" stroke-width="0.75"/>
+  </g>
+  <g clip-path="url(#backClip)">
+    <rect x="78" y="83" width="26" height="3.2" rx="0.8" fill="#E8C645"/>
+    <rect x="76" y="88.5" width="28" height="3.2" rx="0.8" fill="#DFBB3A"/>
+    <rect x="74" y="94" width="30" height="3.2" rx="0.8" fill="#E8C645"/>
+    <rect x="77" y="99.5" width="27" height="3.2" rx="0.8" fill="#E4C140"/>
+    <rect x="82" y="105.5" width="18" height="1.5" rx="0.75" fill="#A5ACB8" opacity="0.7"/>
+  </g>
+
+  <!-- Front page with curled bottom-right corner -->
+  <path
+    d="M 35 13 H 93 A 22 22 0 0 1 115 35 V 69 C 115 76.5 109.5 79.5 101 82.5 C 90.5 86.2 84.5 94 81.2 104 C 79.5 109.2 76.5 111 71 111 H 35 A 22 22 0 0 1 13 89 V 35 A 22 22 0 0 1 35 13 Z"
+    fill="url(#frontPaper)"
+    stroke="#E4E7EE"
+    stroke-width="0.65"
+    filter="url(#curlShadow)"
+  />
+
+  <!-- Zotero red chamfered Z clipped cleanly inside the curled front page -->
+  <g clip-path="url(#frontClip)">
+    <path
+      d="M 41 33 H 86 L 89.5 40 L 59.5 78 H 90 V 90 H 42 L 38.5 83 L 68.5 45 H 41 Z"
+      fill="url(#zoteroRed)"
+    />
+  </g>
+
+  <!-- Subtle curled edge shading -->
+  <path
+    d="M 114.6 70.5 C 113.2 76.5 107.2 79.5 99.5 82.4 C 90.5 85.8 84.5 93 81.2 103.5 C 86.2 98.2 95.8 89.2 104.2 82.2 C 109.8 77.5 113.5 74.2 114.6 70.5 Z"
+    fill="url(#curlBack)"
+    opacity="0.72"
+  />
 </svg>

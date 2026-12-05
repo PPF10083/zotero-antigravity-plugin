@@ -2,6 +2,11 @@
 
 All notable changes to this plugin are documented in this file.
 
+## [0.2.3] - 2026-12-06
+
+### Changed
+- Redesigned `assets/logo.svg` in the classic Zotero 7/8 style (stacked notebook page with colorful index tabs, curled corner with highlighted lines, and chamfered crimson Z).
+
 ## [0.2.2] - 2026-12-06
 
 ### Changed

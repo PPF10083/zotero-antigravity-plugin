@@ -1,7 +1,7 @@
 {
   "name": "zotero",
   "displayName": "Zotero",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Connect Antigravity to your local Zotero desktop library: locate and read PDFs page by page, search and view your PDF highlights and annotations, generate citations, export .bib files, and organize papers.",
   "author": {
     "name": "PPF10083",
