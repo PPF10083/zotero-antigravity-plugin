@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zotero": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.mjs"],
+      "env": {
+        "ZOTERO_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

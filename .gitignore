@@ -1,0 +1,11 @@
+# Runtime secrets & local test artifacts
+local-api-keys.json
+.test-data/
+.env
+.env.*
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
