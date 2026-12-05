@@ -48,5 +48,4 @@ Antigravity discovers the plugin automatically (no build step and no restart req
 
 - MIT License — see [LICENSE](LICENSE).
 - Core MCP server and bundled `pdf.js` assets adapted from ZCode's `zotero` plugin (`v0.2.1`, MIT License). Third-party package notices are preserved in [dist/THIRD_PARTY_NOTICES.txt](dist/THIRD_PARTY_NOTICES.txt).
-- Plugin icon (`assets/icon.png`) from OpenAI's Codex `zotero` plugin (`v0.1.2`, MIT License).
 - Adapted and maintained for Antigravity by [PPF10083](https://github.com/PPF10083).

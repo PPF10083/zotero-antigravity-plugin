@@ -1,7 +1,7 @@
 {
   "name": "zotero",
   "displayName": "Zotero",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Connect Antigravity to your local Zotero desktop library: locate and read PDFs page by page, search and view your PDF highlights and annotations, generate citations, export .bib files, and organize papers.",
   "author": {
     "name": "PPF10083",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/PPF10083/zotero-antigravity-plugin",
   "repository": "https://github.com/PPF10083/zotero-antigravity-plugin",
-  "logo": "assets/icon.png",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "在我的 Zotero 文库里搜索相关论文，找到本地 PDF 路径并列出我的高亮注释",
     "搜索我在 Zotero PDF 中做过的所有相关高亮和批注",

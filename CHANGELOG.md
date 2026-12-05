@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are documented in this file.
 
+## [0.2.2] - 2026-12-06
+
+### Changed
+- Replaced bundled PNG icon with a standalone original vector icon (`assets/logo.svg`).
+- Cleaned up `README.md` and `LICENSE` descriptions accordingly.
+
 ## [0.2.1] - 2026-12-06
 
 ### Added
